@@ -209,5 +209,15 @@
     "venue": "The Truth",
     "city": "Nashville",
     "state": "TN"
+  },
+  {
+    "dates": [
+      "2027-03-19",
+      "2027-03-20",
+      "2027-03-21"
+    ],
+    "venue": "St. Augustine Amphitheatre",
+    "city": "St. Augustine",
+    "state": "FL"
   }
 ]
