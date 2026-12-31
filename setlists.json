@@ -1,6 +1,6 @@
 {
-  "exportDate": "2026-11-01T13:54:21.304Z",
-  "totalShows": 144,
+  "exportDate": "2026-12-31T14:58:23.190Z",
+  "totalShows": 145,
   "setlists": [
     {
       "id": 1673611200000,
@@ -4183,6 +4183,34 @@
         "Halos & Horns",
         "Lord of This World",
         "Sympathy for the Devil"
+      ]
+    },
+    {
+      "id": 1798588800000,
+      "date": "2026-12-30",
+      "city": "Charlotte, NC",
+      "venue": "Bojangles' Coliseum",
+      "songs": [
+        "Contentment Blues",
+        "Stop-Go",
+        "Driving Song",
+        "Fishing",
+        "Machine",
+        "Barstools And Dreamers",
+        "Saint Ex",
+        "Pigeons",
+        "Flat Foot Flewzy",
+        "Climb To Safety",
+        "Goodpeople",
+        "Dark Bar",
+        "Diner",
+        "Jamais Vu",
+        "You Got Yours",
+        "Big Wooly Mammoth",
+        "Conrad",
+        "We Walk Each Other Home",
+        "Walkin' (For Your Love)",
+        "Action Man"
       ]
     }
   ],
