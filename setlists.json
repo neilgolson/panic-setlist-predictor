@@ -1,6 +1,6 @@
 {
-  "exportDate": "2026-12-31T14:58:23.190Z",
-  "totalShows": 145,
+  "exportDate": "2027-01-01T15:28:04.326Z",
+  "totalShows": 146,
   "setlists": [
     {
       "id": 1673611200000,
@@ -4211,6 +4211,41 @@
         "We Walk Each Other Home",
         "Walkin' (For Your Love)",
         "Action Man"
+      ]
+    },
+    {
+      "id": 1798675200000,
+      "date": "2026-12-31",
+      "city": "Charlotte, NC",
+      "venue": "Bojangles' Coliseum",
+      "songs": [
+        "From The Cradle",
+        "Glory",
+        "Can't Get High",
+        "Don't Wanna Lose You",
+        "When You Coming Home",
+        "Dream Song",
+        "Coconut",
+        "Ain't Life Grand",
+        "Holden Oversoul",
+        "Little Lilly",
+        "Blackout Blues",
+        "Second Skin",
+        "Send Your Mind",
+        "Rebirtha",
+        "Wondering",
+        "May Your Glass Be Filled",
+        "Bowlegged Woman",
+        "After Midnight",
+        "Love Tractor",
+        "Just Kissed My Baby",
+        "Tall Boy",
+        "Blue Indian",
+        "Maggot Brain",
+        "Chilly Water",
+        "Up All Night",
+        "Instant Karma!",
+        "Porch Song"
       ]
     }
   ],
